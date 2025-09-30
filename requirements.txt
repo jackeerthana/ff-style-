@@ -1,0 +1,15 @@
+discord.py==2.6.3
+python-dotenv==1.1.1
+aiosqlite==0.21.0
+wavelink==3.4.1
+PyNaCl==1.6.0
+
+# Lavalink is used for music playback (external nodes)
+# No need for yt-dlp or ffmpeg with Lavalink
+#
+# System dependencies for other hosting platforms:
+# - libopus (for voice support)
+#
+# Ubuntu/Debian: apt-get install libopus0
+# Alpine: apk add opus
+# CentOS/RHEL: yum install opus
